@@ -37,8 +37,9 @@ public class MergeSort {
 
             if (l[i] > r[j]) {
                 a[k++] = l[i++];
-            } else
+            } else {
                 a[k++] = r[j++];
+            }
 
         }
 
