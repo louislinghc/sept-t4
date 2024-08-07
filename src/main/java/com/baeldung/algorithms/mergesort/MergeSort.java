@@ -43,8 +43,9 @@ public class MergeSort {
 
         }
 
-        while (i < left)
+        while (i < left) {
             a[k++] = l[i++];
+        }
 
         while (j < right)
             a[k++] = r[j++];
