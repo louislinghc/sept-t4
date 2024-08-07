@@ -1,8 +1,6 @@
-# ISYS3413: SOFTWARE ENGINEERING FUNDAMENTALS for IT
+# Git tutorial
 
-## Git Conflict exercise
-
-The goal of this exercise is to show you the process to solve conflicts manually.
+This repository was created to practice git use case.
 
 Follow your tutorial guidelines to complete this exercise.
 
